@@ -11,9 +11,19 @@ This repository is used to publish ready-to-use scientific drawing tools for end
 ## Current Tool
 
 - **PCA Biplot Tool (Windows .exe)**
-  - Input: `.xlsx` data file
-  - Output: `.png` and `.svg` figures
-  - Includes built-in template download
+- Input: `.xlsx` data file
+- Output: `.png` and `.svg` figures
+- Includes built-in template download
+
+## Example Outputs
+
+Example 1:
+
+![PCA biplot example 1](images/003_pca_biplot1.png)
+
+Example 2:
+
+![PCA biplot example 2](images/003_pca_biplot.png)
 
 ## Download
 
